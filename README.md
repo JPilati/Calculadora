@@ -6,7 +6,9 @@ Faz as quatro operações básicas com números decimais. O botão C limpa a con
 
 ## Como usar
 
-Baixe o repositório e abra o arquivo `index.html` no navegador.
+Use direto no navegador: https://jpilati.github.io/Calculadora/
+
+Ou baixe o repositório e abra o arquivo `index.html`.
 
 ## Arquivos
 
